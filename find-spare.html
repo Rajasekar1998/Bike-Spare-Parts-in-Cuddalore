@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Find Spare Parts | Spare King</title><link rel="stylesheet" href="style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head><body>
+<header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+<a class="brand" href="index.html"><span>SPARE <b>KING</b><small>CUDDALORE</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="choose-bike.html">Choose Bike</a><a href="spare-parts.html">Spare Parts</a><a href="find-spare.html">Find Spare Parts</a><a class="nav-contact" href="enquiry.html">Enquiry</a></div>
+</nav></header>
+<main><section class="page-shell"><div class="container"><div class="page-heading"><span class="section-kicker">QUICK PARTS SEARCH</span><h1>FIND <em>SPARE PARTS</em></h1><p>Search by part number, part name, or use your bike details when you do not know the part number.</p></div><div class="page-panel">
+<div class="form-stack">
+<div class="form-field wide"><label for="partQuery">PART NUMBER OR PART NAME</label><input id="partQuery" placeholder="Enter part number or e.g. spark plug, engine oil"></div>
+<div class="form-field"><label for="findBrand">BIKE BRAND (OPTIONAL)</label><select id="findBrand"><option value="">Select brand</option><option>Yamaha</option><option>Bajaj</option><option>Honda</option><option>Hero</option><option>TVS</option><option>Suzuki</option><option>Royal Enfield</option></select></div>
+<div class="form-field"><label for="findModel">BIKE MODEL (OPTIONAL)</label><input id="findModel" placeholder="e.g. R15, NS200, Splendor Plus"></div>
+<div class="form-field"><label for="findVariant">VARIANT / YEAR (OPTIONAL)</label><input id="findVariant" placeholder="e.g. V3, BS6, 2022"></div>
+<div class="form-field"><label for="findPartType">PART CATEGORY (OPTIONAL)</label><select id="findPartType"><option value="">Any category</option><option>Engine Parts</option><option>Brake Parts</option><option>Clutch & Drive</option><option>Electrical</option><option>Body & Controls</option><option>Other Parts</option></select></div>
+</div>
+<button class="btn btn-red" id="runPartSearch" type="button" style="margin-top:20px">Search Spare Parts ↗</button>
+<div class="empty-result" id="searchResults" aria-live="polite" style="margin-top:20px">Enter a part number or part name to search. This preview has no verified inventory database connected yet.</div>
+<div class="notice">A part number search can identify a part only when that number exists in the verified catalogue. Bike-based search must match the exact model, variant and year before fitment can be confirmed.</div>
+</div></div></section></main><footer class="site-footer"><div class="container footer-inner"><span>© SPARE KING · CUDDALORE</span><span>Preview build · Fitment and stock require verification</span></div></footer><script src="script.js"></script></body></html>
