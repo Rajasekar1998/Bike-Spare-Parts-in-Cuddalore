@@ -1,0 +1,170 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spare Parts | Spare King</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a class="brand" href="index.html">
+            <span>SPARE <b>KING</b><small>CUDDALORE</small></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="choose-bike.html">Choose Bike</a>
+            <a href="spare-parts.html">Spare Parts</a>
+            <a href="find-spare.html">Find Spare Parts</a>
+            <a class="nav-contact" href="enquiry.html">Enquiry</a>
+        </div>
+
+    </nav>
+</header>
+
+<main>
+<section class="page-shell">
+<div class="container">
+
+    <div class="page-heading">
+        <span class="section-kicker">SPARE PARTS CATALOGUE</span>
+        <h1>FIND THE RIGHT <em>PART</em></h1>
+        <p>Your selected bike details are carried forward automatically.</p>
+    </div>
+
+    <div class="page-panel">
+
+        <div class="back-row">
+            <strong>Selected bike</strong>
+            <a class="text-link" href="choose-bike.html">Change bike</a>
+        </div>
+
+        <div class="selected-summary" id="partsBikeSummary">
+            No bike selected yet.
+        </div>
+
+        <!-- BROWSE CATEGORIES -->
+
+        <div class="page-topline">
+            <strong>Browse Spare Parts</strong>
+            <span class="section-kicker">SELECT ONE OR MORE CATEGORIES</span>
+        </div>
+
+        <div class="page-grid" id="partsCategories">
+
+            <button type="button" class="choice-card" data-part-category="Engine Parts" aria-pressed="false">
+                <span class="mark">01</span>
+                <strong>Engine Parts</strong>
+                <small>Half Engine, Full Engine and components</small>
+            </button>
+
+            <button type="button" class="choice-card" data-part-category="Brake Parts" aria-pressed="false">
+                <span class="mark">02</span>
+                <strong>Brake Parts</strong>
+                <small>Brake pads, shoes, cables and discs</small>
+            </button>
+
+            <button type="button" class="choice-card" data-part-category="Clutch & Drive" aria-pressed="false">
+                <span class="mark">03</span>
+                <strong>Clutch & Drive</strong>
+                <small>Clutch plates, chain and sprocket</small>
+            </button>
+
+            <button type="button" class="choice-card" data-part-category="Electrical" aria-pressed="false">
+                <span class="mark">04</span>
+                <strong>Electrical</strong>
+                <small>Bulbs, indicators, switches and battery</small>
+            </button>
+
+            <button type="button" class="choice-card" data-part-category="Body & Controls" aria-pressed="false">
+                <span class="mark">05</span>
+                <strong>Body & Controls</strong>
+                <small>Mirrors, levers, cables and panels</small>
+            </button>
+
+            <button type="button" class="choice-card" data-part-category="Other Parts" aria-pressed="false">
+                <span class="mark">06</span>
+                <strong>Other Parts</strong>
+                <small>Bolts, nuts and other components</small>
+            </button>
+
+        </div>
+
+        <!-- SELECTED PARTS LIST -->
+
+        <div class="selected-parts-section">
+
+            <div class="page-topline selected-parts-heading">
+                <strong>Selected Parts List</strong>
+                <span class="section-kicker">OPEN CATEGORY TO SELECT PRODUCTS</span>
+            </div>
+
+            <div id="partsResult" aria-live="polite">
+                <div class="empty-result">
+                    Select one or more categories above.
+                    Your selected categories will appear here.
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ADD SELECTED PARTS -->
+
+        <div class="parts-action-row">
+            <button type="button" class="btn btn-red" id="addSelectedParts">
+                Add Selected Parts to List
+            </button>
+        </div>
+
+        <!-- CART -->
+
+        <div class="cart-panel" id="sparePartsCart">
+
+            <div class="cart-heading">
+                <h2>YOUR PARTS LIST</h2>
+                <span data-cart-count>0</span>
+            </div>
+
+            <div class="cart-items" data-cart-list>
+                <p class="empty-cart">Your list is empty.</p>
+            </div>
+
+            <button type="button" class="btn btn-red" id="continueToEnquiry">
+                Continue to Enquiry →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <span>© SPARE KING · CUDDALORE</span>
+        <span>Preview build · Fitment and stock require verification</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
