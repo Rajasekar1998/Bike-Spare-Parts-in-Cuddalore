@@ -33,7 +33,7 @@ Open `index.html` in a browser, or run the project using a local development ser
 ## Shop
 
 Spare King  
-47, East Coast Rd, Allpettai, Manjakuppam,  
+139, Nethaji Rd, Allpettai, Manjakuppam,  
 Cuddalore, Tamil Nadu 607001, India.
 
 ## Important
